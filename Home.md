@@ -1,6 +1,8 @@
 Welcome to the magento2-imgix wiki!
 
-# Use a ViewModel to use Imgix on any image you want. Be sure to add a Web proxy source in Imgix and configure your secure sign key.
+# Use a ViewModel to use Imgix on any image you want. 
+
+Be sure to add a Web proxy source in Imgix and configure your secure sign key.
 
 ```php
 <?php
