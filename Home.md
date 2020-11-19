@@ -49,6 +49,6 @@ And use it in your template;
 $imgix = $block->getImgix();
 ?>
 <div>
-    <img src="<?=$imgix->getSignedUrl($$yourentity->getImageUrl(), ['w' => 500, 'h' => 500, 'auto' => 'compress']); ?>" />
+    <img src="<?=$imgix->getSignedUrl($yourentity->getImageUrl(), ['w' => 500, 'h' => 500, 'auto' => 'compress']); ?>" />
 </div>
 ```
