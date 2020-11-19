@@ -2,7 +2,7 @@ Welcome to the magento2-imgix wiki!
 
 # Use a ViewModel to use Imgix on any image you want. Be sure to add a Web proxy source in Imgix and configure your secure sign key.
 
-```
+```php
 <?php
 
 namespace Vendor\ImgixExtended\ViewModel;
@@ -31,7 +31,7 @@ class Image implements ArgumentInterface
 
 Now inject it into your block;
 
-```
+```xml
 <block class="\Magento\Framework\View\Element\Template" template="template.phtml">
     <arguments>
         <argument name="imgix" xsi:type="object">\Elgentos\PrismicImgix\ViewModel\Image</argument>
@@ -41,7 +41,7 @@ Now inject it into your block;
 
 And use it in your template;
 
-```
+```php
 <?php declare(strict_types=1);
 /** @var $block \Magento\Framework\View\Element\Temp */
 $imgix = $block->getImgix();
